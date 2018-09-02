@@ -21,3 +21,17 @@ I had downloaded these tools in attempt to create and use Azure to deploy my app
 
 The link in which I used to download these tools were:  
 https://www.microsoft.com/en-us/download/
+
+***
+
+## Development Environment
+To create this software I made use of my personal laptop (Asus - Intel Core i7, 7th Gen) , home internet as well as Visual Studio 2015 Enterprise. This Movie Trivia application has taken me the full six(6) days to complete as well as record all documentation. 
+I made use of multiple tutorials and guides to assist me through this development process as none of the above have been covered in my syllabus at Varisty College.
+ 
+Of the many guides that I used, I found that w3schools were most helpful. 
+[w3schools](https://www.w3schools.com/)
+
+
+
+
+
