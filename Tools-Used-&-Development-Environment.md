@@ -29,7 +29,7 @@ To create this software I made use of my personal laptop (Asus - Intel Core i7, 
 I made use of multiple tutorials and guides to assist me through this development process as none of the above have been covered in my syllabus at Varisty College.
  
 Of the many guides that I used, I found that w3schools were most helpful. 
-[Click here to go to w3schhols page!](https://www.w3schools.com/)
+[Click here to go to w3schools page!](https://www.w3schools.com/)
 
 
 
