@@ -1,3 +1,0 @@
-HTML5
-Javascript
-CSS3
