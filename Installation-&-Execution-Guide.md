@@ -18,30 +18,30 @@ _- If it is not visible, select View -> Solution Explorer OR enter Ctrl+Alt+L on
 ![solution](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/teamEx.png)
 * Select index.html 
 * Press F5 on keyboard OR press run. 
-_Note: You may select a different browser. However, Google Chrome is most recommended! _
+_Note: You may select a different browser. However, Google Chrome is most recommended!_ 
 ![run](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/run.png)
 
-The web browser of your choice will open up and display the movie trivia web application. 
-If you wish to play the trivia game now, you may. Follow the prompts and enjoy your gameplay!
+_The web browser of your choice will open up and display the movie trivia web application. _
+_If you wish to play the trivia game now, you may. Follow the prompts and enjoy your gameplay!_
 
-However, if you wish to play multiplayer you simply can open another window in your browser, copy the URL and paste it in the new window. 
-![multi1](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/multi%201.PNG)
-Once the game is complete, compare your score with your friend to see who is the winner. 
+* However, if you wish to play multiplayer you simply can open another window in your browser, copy the URL and paste it in the new window. 
+ ![multi1](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/multi%201.PNG)
+* Once the game is complete, compare your score with your friend to see who is the winner. 
 _Note: The winner has the highest score_
 ![mult2](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/multi%202.PNG)
 
-**If you would prefer to play the movie trivia game via a mobile device, follow the next steps. **
+**If you would prefer to play the movie trivia game via a mobile device, follow the next steps.**
 
 ## Installation
-I have installed Visual Studio Emulator for Android to run the program - to test on a mobile device. 
+* I have installed Visual Studio Emulator for Android to run the program - to test on a mobile device. 
 You can download the emulator here : [Click to download emulator](https://visualstudio.microsoft.com/vs/msft-android-emulator/)
 
-There are no other installations needed. To run the game on  a mobile device you have to use the emulator in which you have just downloaded. 
+* There are no other installations needed. To run the game on  a mobile device you have to use the emulator in which you have just downloaded. 
 
-Once the download is complete, open the vs_emulatorsetup.exe - should be located in your Downloads folder.
+* Once the download is complete, open the vs_emulatorsetup.exe - should be located in your Downloads folder.
 ![download](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/download.PNG)
 
-Complete the setup 
+* Complete the setup. 
 ![setup](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/setup.PNG)
 
 
