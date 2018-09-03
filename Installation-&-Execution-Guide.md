@@ -56,6 +56,8 @@ You can download the emulator here : [Click to download emulator](https://visual
 ![launch](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/launch.PNG)
 
 * Switch back to Visual Studio & run the application through the emulator.
+![runningEmulator](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/runnin.PNG)
+
 
 
 
