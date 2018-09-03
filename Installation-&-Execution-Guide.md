@@ -12,15 +12,25 @@
 ## Execution
 * Open the FinalMovieMobile.sln file (it is not placed in a folder)
 _Note: Open the project in Visual Studio 2015 to ensure no errors & issues._ 
-
+![Open](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/openvs.png)
 * Open Solution Explorer (on the right) 
 _- If it is not visible, select View -> Solution Explorer OR enter Ctrl+Alt+L on your keyboard._
+![solution](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/teamEx.png)
 * Select index.html 
 * Press F5 on keyboard OR press run. 
 _Note: You may select a different browser. However, Google Chrome is most recommended! _
+![run](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/run.png)
 
 The web browser of your choice will open up and display the movie trivia web application. 
-DO NOT PLAY AS YET.
+If you wish to play the trivia game now, you may. Follow the prompts and enjoy your gameplay!
+
+However, if you wish to play multiplayer you simply can open another window in your browser, copy the URL and paste it in the new window. 
+![multi1](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/multi%201.PNG)
+Once the game is complete, compare your score with your friend to see who is the winner. 
+_Note: The winner has the highest score_
+![mult2](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/multi%202.PNG)
+
+**If you would prefer to play the movie trivia game via a mobile device, follow the next steps. **
 
 ## Installation
 I have installed Visual Studio Emulator for Android to run the program - to test on a mobile device. 
