@@ -34,9 +34,17 @@ _Note: The winner has the highest score_
 
 ## Installation
 I have installed Visual Studio Emulator for Android to run the program - to test on a mobile device. 
-You can download the emulator here : 
+You can download the emulator here : [Click to download emulator](https://visualstudio.microsoft.com/vs/msft-android-emulator/)
+
+There are no other installations needed. To run the game on  a mobile device you have to use the emulator in which you have just downloaded. 
+
+Once the download is complete, open the vs_emulatorsetup.exe - should be located in your Downloads folder.
+![download](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/download.PNG)
+
+Complete the setup 
+![setup](https://github.com/JessieMuller/WebMovieTrivia/blob/master/images/setup.PNG)
 
 
-A
+
 
 
